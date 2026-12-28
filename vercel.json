@@ -39,6 +39,36 @@
       "source": "/centro",
       "destination": "https://www.yuubus.com/rutas/?utm_source=qr&utm_medium=offline&utm_campaign=centro_oaxaca",
       "permanent": false
+    },
+    {
+      "source": "/app",
+      "destination": "https://play.google.com/store/apps/details?id=mx.oaxaca.rutasoaxaca&referrer=utm_source%3Dgo%26utm_medium%3Dredirect%26utm_campaign%3Dapp",
+      "permanent": false
+    },
+    {
+      "source": "/app/tiktok",
+      "destination": "https://play.google.com/store/apps/details?id=mx.oaxaca.rutasoaxaca&referrer=utm_source%3Dtiktok%26utm_medium%3Dbio%26utm_campaign%3Dyuubus",
+      "permanent": false
+    },
+    {
+      "source": "/app/facebook",
+      "destination": "https://play.google.com/store/apps/details?id=mx.oaxaca.rutasoaxaca&referrer=utm_source%3Dfacebook%26utm_medium%3Dorganic%26utm_campaign%3Dyuubus",
+      "permanent": false
+    },
+    {
+      "source": "/app/instagram",
+      "destination": "https://play.google.com/store/apps/details?id=mx.oaxaca.rutasoaxaca&referrer=utm_source%3Dinstagram%26utm_medium%3Dorganic%26utm_campaign%3Dyuubus",
+      "permanent": false
+    },
+    {
+      "source": "/app/qr",
+      "destination": "https://play.google.com/store/apps/details?id=mx.oaxaca.rutasoaxaca&referrer=utm_source%3Dqr%26utm_medium%3Dcalcomania%26utm_campaign%3Dparadas_centro",
+      "permanent": false
+    },
+    {
+      "source": "/app/whatsapp",
+      "destination": "https://play.google.com/store/apps/details?id=mx.oaxaca.rutasoaxaca&referrer=utm_source%3Dwhatsapp%26utm_medium%3Dshare%26utm_campaign%3Dyuubus",
+      "permanent": false
     }
   ]
 }
